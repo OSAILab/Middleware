@@ -1,3 +1,6 @@
 # Preserve the verified Android artifact payload on every checkout platform.
 depend/libs/** -text
 depend/src/main/assets/** -text
+depend/src/main/AndroidManifest.xml -text
+depend/src/main/aidl/** -text
+depend/source-consumer.pro -text
